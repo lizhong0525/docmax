@@ -3,7 +3,7 @@
 **把 DeepSeek 变成「只改你选中那段字」的编辑引擎。**
 一个本地运行的极简 Markdown 编辑器：选中文字 → 说一句怎么改 → 模型流式返回 → 词级差异审阅 → 接受（一步撤销）/ 放弃。
 
-[项目主页（HTML）](https://lizhong0525.github.io/docmax/) · [设计说明](DESIGN.md) · [验证报告](docs/ui-verification.md) · [Word 导入](#从-word-导入docx--markdown)
+[项目主页（HTML）](https://lizhong0525.github.io/docmax/) · [Word 插件](./word-addin/README.md) · [设计说明](DESIGN.md) · [验证报告](docs/ui-verification.md) · [Word 导入](#从-word-导入docx--markdown)
 
 ![许可证](https://img.shields.io/badge/license-未声明-lightgrey)
 ![Node](https://img.shields.io/badge/Node-%E2%89%A522-339933)
